@@ -1,0 +1,14 @@
+names:
+- '-'
+- Emergency Vehicle
+- Regular Vehicle
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: emergency-vehicle-priority
+  url: https://universe.roboflow.com/adha/emergency-vehicle-priority/dataset/2
+  version: 2
+  workspace: adha
+test: /home/ankitji/Desktop/tfs2/emergency-vehicle-gpu/Emergency Vehicle Priority.v2i.yolov8/test/images
+train: /home/ankitji/Desktop/tfs2/emergency-vehicle-gpu/Emergency Vehicle Priority.v2i.yolov8/train/images
+val: /home/ankitji/Desktop/tfs2/emergency-vehicle-gpu/Emergency Vehicle Priority.v2i.yolov8/valid/images
